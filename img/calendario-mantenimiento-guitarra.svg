@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title id="t">Calendario de mantenimiento de la guitarra para principiantes</title>
+  <desc id="d">Infografía en cuatro columnas. Cada vez que tocas: lávate las manos, pasa un paño por las cuerdas y guárdala en su funda. Cada semana: comprueba la afinación y limpia el polvo del cuerpo. Cada 2 o 3 meses: cambia las cuerdas y limpia e hidrata el diapasón. Cada año: revisa la altura de las cuerdas y el mástil o llévala a un luthier.</desc>
+  <rect width="800" height="520" rx="24" fill="#fbfaf8"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#231c16" letter-spacing="-0.5">Cuándo cuidar tu guitarra</text>
+  <text x="40" y="88" font-size="17" fill="#6f655c">Calendario de mantenimiento para principiantes</text>
+  <line x1="70" y1="140" x2="730" y2="140" stroke="#e6e0d9" stroke-width="4"/>
+  <g fill="#9a4f17"><circle cx="115" cy="140" r="12"/><circle cx="305" cy="140" r="12"/><circle cx="495" cy="140" r="12"/><circle cx="685" cy="140" r="12"/></g>
+  <g fill="#ffffff" stroke="#e6e0d9" stroke-width="1.5">
+    <rect x="30" y="170" width="170" height="300" rx="16"/><rect x="220" y="170" width="170" height="300" rx="16"/>
+    <rect x="410" y="170" width="170" height="300" rx="16"/><rect x="600" y="170" width="170" height="300" rx="16"/>
+  </g>
+  <g font-size="18" font-weight="700" fill="#9a4f17">
+    <text x="48" y="206">Cada vez</text><text x="238" y="206">Cada semana</text><text x="428" y="206">Cada 2-3 meses</text><text x="618" y="206">Cada año</text>
+  </g>
+  <g font-size="15" fill="#231c16">
+    <text x="48" y="244">• Lávate las</text><text x="62" y="264">manos antes</text>
+    <text x="48" y="298">• Paño seco por</text><text x="62" y="318">las cuerdas</text>
+    <text x="48" y="352">• Guárdala en su</text><text x="62" y="372">funda o soporte</text>
+
+    <text x="238" y="244">• Comprueba la</text><text x="252" y="264">afinación con</text><text x="252" y="284">el afinador</text>
+    <text x="238" y="318">• Quita el polvo</text><text x="252" y="338">del cuerpo</text>
+
+    <text x="428" y="244">• Cambia las</text><text x="442" y="264">cuerdas</text>
+    <text x="428" y="298">• Limpia e hidrata</text><text x="442" y="318">el diapasón</text>
+    <text x="428" y="352">• Revisa clavijas</text><text x="442" y="372">y puente</text>
+
+    <text x="618" y="244">• Revisa la altura</text><text x="632" y="264">de las cuerdas</text>
+    <text x="618" y="298">• Comprueba que</text><text x="632" y="318">el mástil está</text><text x="632" y="338">recto</text>
+    <text x="618" y="372">• Ajuste en un</text><text x="632" y="392">luthier si hace falta</text>
+  </g>
+  <rect x="30" y="484" width="740" height="26" rx="13" fill="#9a4f17" fill-opacity="0.1"/>
+  <text x="400" y="502" font-size="14" fill="#231c16" text-anchor="middle">Evita el calor, el sol directo y la humedad extrema (ideal: 45-55 % de humedad) · Guitaste</text>
+</svg>

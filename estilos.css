@@ -368,6 +368,29 @@ body > footer p { margin: 0 0 .4rem; }
 body > footer p:first-child { font-weight: 600; color: var(--fg); }
 body > footer a { color: var(--muted); }
 
+
+/* ---------- Listas numeradas y glosario (22/12/2026) ---------- */
+
+ol { padding-left: 1.4rem; margin: 0 0 1rem; }
+ol li::marker { color: var(--accent); font-weight: 650; }
+
+dl { margin: 0 0 1rem; }
+dt {
+  margin-top: 1.4rem;
+  font-weight: 650;
+  font-size: 1.08rem;
+  color: var(--fg);
+}
+dd {
+  margin: .25rem 0 0;
+  padding-left: .9rem;
+  border-left: 3px solid color-mix(in srgb, var(--accent) 35%, transparent);
+}
+dt:target, dt:target + dd { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+
+/* Enlaces del pie */
+body > footer nav { margin: .2rem 0 .8rem; line-height: 2; }
+
 /* ---------- Accesibilidad ---------- */
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title id="t">Afinación estándar de la guitarra: Mi, La, Re, Sol, Si, Mi</title>
+  <desc id="d">Infografía de las seis cuerdas de la guitarra de la más gruesa a la más fina: sexta cuerda Mi (E2, 82,4 Hz), quinta La (A2, 110 Hz), cuarta Re (D3, 146,8 Hz), tercera Sol (G3, 196 Hz), segunda Si (B3, 246,9 Hz) y primera Mi (E4, 329,6 Hz). Truco para recordarlo: Mi Lado Re Sol Si Mi.</desc>
+  <rect width="800" height="500" rx="24" fill="#fbfaf8"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#231c16" letter-spacing="-0.5">Afinación estándar de la guitarra</text>
+  <text x="40" y="88" font-size="17" fill="#6f655c">De la cuerda más gruesa (6.ª) a la más fina (1.ª), tocadas al aire</text>
+  <!-- cabecera de columnas -->
+  <g font-size="13" font-weight="700" fill="#6f655c" letter-spacing="1">
+    <text x="40" y="132">CUERDA</text>
+    <text x="150" y="132">NOTA</text>
+    <text x="640" y="132">FRECUENCIA</text>
+  </g>
+  <!-- mástil -->
+  <rect x="250" y="146" width="360" height="292" rx="10" fill="#e9d3b8"/>
+  <g stroke="#c9ab86" stroke-width="3">
+    <line x1="340" y1="146" x2="340" y2="438"/><line x1="430" y1="146" x2="430" y2="438"/><line x1="520" y1="146" x2="520" y2="438"/>
+  </g>
+  <circle cx="475" cy="292" r="8" fill="#c9ab86"/>
+  <!-- cuerdas: y, grosor, numero, nota, cifrado, Hz -->
+  <g>
+    <line x1="240" y1="170" x2="620" y2="170" stroke="#7a5a3a" stroke-width="6"/>
+    <line x1="240" y1="220" x2="620" y2="220" stroke="#7a5a3a" stroke-width="5"/>
+    <line x1="240" y1="270" x2="620" y2="270" stroke="#7a5a3a" stroke-width="4"/>
+    <line x1="240" y1="320" x2="620" y2="320" stroke="#9c9389" stroke-width="3"/>
+    <line x1="240" y1="370" x2="620" y2="370" stroke="#9c9389" stroke-width="2"/>
+    <line x1="240" y1="420" x2="620" y2="420" stroke="#9c9389" stroke-width="1.5"/>
+  </g>
+  <g font-size="17" fill="#231c16">
+    <text x="40" y="176">6.ª (grave)</text><text x="40" y="226">5.ª</text><text x="40" y="276">4.ª</text>
+    <text x="40" y="326">3.ª</text><text x="40" y="376">2.ª</text><text x="40" y="426">1.ª (aguda)</text>
+  </g>
+  <g font-size="19" font-weight="700" fill="#9a4f17">
+    <text x="150" y="177">Mi <tspan font-weight="400" fill="#6f655c" font-size="15">E</tspan></text>
+    <text x="150" y="227">La <tspan font-weight="400" fill="#6f655c" font-size="15">A</tspan></text>
+    <text x="150" y="277">Re <tspan font-weight="400" fill="#6f655c" font-size="15">D</tspan></text>
+    <text x="150" y="327">Sol <tspan font-weight="400" fill="#6f655c" font-size="15">G</tspan></text>
+    <text x="150" y="377">Si <tspan font-weight="400" fill="#6f655c" font-size="15">B</tspan></text>
+    <text x="150" y="427">Mi <tspan font-weight="400" fill="#6f655c" font-size="15">E</tspan></text>
+  </g>
+  <g font-size="16" fill="#231c16">
+    <text x="640" y="176">82,4 Hz</text><text x="640" y="226">110 Hz</text><text x="640" y="276">146,8 Hz</text>
+    <text x="640" y="326">196 Hz</text><text x="640" y="376">246,9 Hz</text><text x="640" y="426">329,6 Hz</text>
+  </g>
+  <rect x="40" y="452" width="720" height="34" rx="17" fill="#9a4f17" fill-opacity="0.1"/>
+  <text x="400" y="475" font-size="16" fill="#231c16" text-anchor="middle">Truco para recordarlo: <tspan font-weight="700" fill="#9a4f17">«Mi Lado Re Sol Si Mi»</tspan> · Guitaste</text>
+</svg>
