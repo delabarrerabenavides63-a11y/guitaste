@@ -13,7 +13,7 @@
   <g font-size="14" fill="#6f655c" text-anchor="middle">
     <text x="166" y="392">1</text><text x="278" y="392">2</text><text x="390" y="392">3</text><text x="502" y="392">4</text><text x="614" y="392">5</text>
   </g>
-  <text x="390" y="414" font-size="13" fill="#6f655c" text-anchor="middle" letter-spacing="1">TRASTE</text>
+  <text x="390" y="414" font-size="13" fill="#6f655c" text-anchor="middle">Traste</text>
   <!-- cuerdas y=140..350 cada 42 -->
   <g stroke-linecap="round">
     <line x1="104" y1="140" x2="700" y2="140" stroke="#7a5a3a" stroke-width="5"/>

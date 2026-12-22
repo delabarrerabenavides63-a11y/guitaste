@@ -5,10 +5,10 @@
   <text x="40" y="58" font-size="30" font-weight="700" fill="#231c16" letter-spacing="-0.5">Afinación estándar de la guitarra</text>
   <text x="40" y="88" font-size="17" fill="#6f655c">De la cuerda más gruesa (6.ª) a la más fina (1.ª), tocadas al aire</text>
   <!-- cabecera de columnas -->
-  <g font-size="13" font-weight="700" fill="#6f655c" letter-spacing="1">
-    <text x="40" y="132">CUERDA</text>
-    <text x="150" y="132">NOTA</text>
-    <text x="640" y="132">FRECUENCIA</text>
+  <g font-size="13" font-weight="700" fill="#6f655c">
+    <text x="40" y="132">Cuerda</text>
+    <text x="150" y="132">Nota</text>
+    <text x="640" y="132">Frecuencia</text>
   </g>
   <!-- mástil -->
   <rect x="250" y="146" width="360" height="292" rx="10" fill="#e9d3b8"/>
@@ -42,5 +42,5 @@
     <text x="640" y="326">196 Hz</text><text x="640" y="376">246,9 Hz</text><text x="640" y="426">329,6 Hz</text>
   </g>
   <rect x="40" y="452" width="720" height="34" rx="17" fill="#9a4f17" fill-opacity="0.1"/>
-  <text x="400" y="475" font-size="16" fill="#231c16" text-anchor="middle">Truco para recordarlo: <tspan font-weight="700" fill="#9a4f17">«Mi Lado Re Sol Si Mi»</tspan> · Guitaste</text>
+  <text x="400" y="475" font-size="16" fill="#231c16" text-anchor="middle">Truco para recordarlo: <tspan font-weight="700" fill="#9a4f17">"Mi Lado Re Sol Si Mi"</tspan> · Guitaste</text>
 </svg>

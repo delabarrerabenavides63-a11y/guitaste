@@ -181,12 +181,10 @@ h3 {
 }
 
 h4 {
-  font-size: .78rem;
+  font-size: 1rem;
   line-height: 1.3;
-  letter-spacing: .07em;
-  text-transform: uppercase;
   font-weight: 650;
-  color: var(--muted);
+  color: var(--fg);
   margin: 1.4rem 0 .4rem;
 }
 
@@ -273,7 +271,7 @@ article[id] > h3 { margin-top: 0; }
 article[id] > figure { margin: 1rem -.5rem; }
 article[id] > p:last-child { margin: 1.5rem 0 0; }
 
-/* Botón «Ver precio en Amazon» (todos los enlaces de afiliado) */
+/* Botón "Ver precio en Amazon" (todos los enlaces de afiliado) */
 a[rel~="sponsored"] {
   display: inline-block;
   padding: .75rem 1.3rem;
@@ -318,9 +316,7 @@ th, td {
 }
 
 th {
-  font-size: .75rem;
-  letter-spacing: .06em;
-  text-transform: uppercase;
+  font-size: .85rem;
   font-weight: 650;
   color: var(--muted);
   background: color-mix(in srgb, var(--line) 35%, var(--surface));
@@ -334,7 +330,7 @@ td:first-child { font-weight: 600; }
   table { font-size: .85rem; }
   th, td { padding: .6rem .4rem; hyphens: auto; }
   th:first-child, td:first-child { padding-left: .65rem; }
-  th { font-size: .78rem; letter-spacing: 0; text-transform: none; }
+  th { font-size: .78rem; }
   td:last-child { white-space: nowrap; }
 }
 
